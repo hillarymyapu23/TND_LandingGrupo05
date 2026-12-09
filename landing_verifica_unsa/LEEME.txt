@@ -1,0 +1,25 @@
+LANDING PAGE — VERIFICA ANTES DE COMPARTIR
+Equipo 05 · Taller de Narrativa Digital · Laboratorio 14
+
+ARCHIVOS
+- index.html: página principal.
+- estilos.css: diseño y adaptación a móviles.
+- app.js: menú móvil y carrusel interactivo.
+- assets/: seis imágenes del carrusel, ordenadas del 1 al 6.
+- recursos/mini-pagina.html: copia local de la mini página entregada.
+
+CÓMO ABRIR
+1. Descomprime la carpeta.
+2. Abre index.html en un navegador.
+3. Para publicar, sube toda la carpeta conservando la estructura de archivos.
+
+ENLACES PUBLICADOS
+- Video: https://youtu.be/RuyYaVFvDUg
+- Carrusel: https://www.instagram.com/p/Dgut_NtkV55/
+- Mini página: https://hillarymyapu23.github.io/MiniPaginaWeb/
+- Twine: https://hillarymyapu23.github.io/verifica-antes-de-compartir/
+
+NOTA SOBRE LA FUENTE
+La publicación de Facebook de la UNSA enlazada en la página trata sobre correos fraudulentos y suplantación de la Mesa de Partes. Se presenta como referencia general de prevención, no como prueba de una suspensión de clases. El comunicado que aparece en la historia es ficticio.
+
+El video se integra desde YouTube para no duplicar el archivo MP4 de gran tamaño dentro del paquete.
